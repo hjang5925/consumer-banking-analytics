@@ -178,13 +178,12 @@ These recommendations are exploratory and require additional validation before i
 bank_customer_retention_analytics/
 │
 ├── data/
-│   └── Churn_Modelling.csv
+│   └── README.md
 │
 ├── notebook/
 │   └── churn_analysis.ipynb
 │
 ├── sql/
-│   ├── banking.db
 │   └── churn_queries.sql
 │
 ├── dashboard/
